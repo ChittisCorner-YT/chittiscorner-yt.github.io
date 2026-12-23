@@ -1,0 +1,6 @@
+title: "Chitti's Corner: sources"
+description: Sources and research notes for every Chitti's Corner video
+theme: minima
+markdown: kramdown
+kramdown:
+  input: GFM
