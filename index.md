@@ -12,6 +12,6 @@ Every video on Chitti's Corner explains how something you use every day really w
 
 ## How we make the videos
 
-Every video starts with research. We go to the original source wherever we can: company reports, government regulators, court papers and published studies. Every number is checked before it goes in. The pictures are made for each video, scene by scene, with no stock footage and no AI-generated images. An AI assistant helps us build the animation. The voice is an AI voice made with ElevenLabs.
+Every video starts with research. We go to the original source wherever we can: company reports, government regulators, court papers and published studies. Every number is checked before it goes in. The pictures are made for each video, scene by scene, with no stock footage and no AI-generated images. The voice is an AI voice from the ElevenLabs voice library, used under our paid ElevenLabs plan, which allows commercial use.
 
 Spotted a mistake? Tell us in the video's comments. Fixes are listed on the [corrections page](corrections/).
